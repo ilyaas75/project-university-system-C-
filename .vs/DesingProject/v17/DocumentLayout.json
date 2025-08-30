@@ -1,0 +1,427 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\DesingProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|c:\\users\\hp\\desktop\\desingproject\\desingproject\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\examination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\examination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\proferssore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\proferssore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\homes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\homes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\examination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\examination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\proferssore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\proferssore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\homes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\homes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|C:\\Users\\hp\\Desktop\\DesingProject\\desingproject\\attendance.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3CCA1-1E4A-4430-B636-E28EC29CE47F}|DesingProject\\DesingProject.csproj|solutionrelative:desingproject\\attendance.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fees.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Fees.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Fees.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Fees.cs",
+              "RelativeToolTip": "DesingProject\\Fees.cs",
+              "ViewState": "AQIAAOEBAAAAAAAAAAAUwPQBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T17:41:46.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Proferssore.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Proferssore.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Proferssore.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Proferssore.cs",
+              "RelativeToolTip": "DesingProject\\Proferssore.cs",
+              "ViewState": "AQIAAEgBAAAAAAAAAAAAACUBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:25:41.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Courses.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Courses.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Courses.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Courses.cs",
+              "RelativeToolTip": "DesingProject\\Courses.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAcwJUBAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T16:51:29.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "user.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\user.cs",
+              "RelativeDocumentMoniker": "DesingProject\\user.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\user.cs",
+              "RelativeToolTip": "DesingProject\\user.cs",
+              "ViewState": "AQIAAB8BAAAAAAAAAAAwwLAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T12:07:34.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "College.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\College.cs",
+              "RelativeDocumentMoniker": "DesingProject\\College.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\College.cs",
+              "RelativeToolTip": "DesingProject\\College.cs",
+              "ViewState": "AQIAAHMAAAAAAAAAAAAYwBUBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T12:11:09.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Class.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Class.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Class.cs",
+              "RelativeToolTip": "DesingProject\\Class.cs",
+              "ViewState": "AQIAAGYBAAAAAAAAAAAAAPIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T19:25:16.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Examination.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Examination.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Examination.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Examination.cs",
+              "RelativeToolTip": "DesingProject\\Examination.cs",
+              "ViewState": "AQIAAAAEAAAAAAAAAAAQwBsEAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T18:52:27.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Students.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Students.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Students.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Students.cs",
+              "RelativeToolTip": "DesingProject\\Students.cs",
+              "ViewState": "AQIAAO4AAAAAAAAAAAAQwCoBAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T19:08:34.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "College.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\College.cs",
+              "RelativeDocumentMoniker": "DesingProject\\College.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\College.cs [Design]",
+              "RelativeToolTip": "DesingProject\\College.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T12:04:54.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Departments.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Departments.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Departments.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Departments.cs",
+              "RelativeToolTip": "DesingProject\\Departments.cs",
+              "ViewState": "AQIAAAkBAAAAAAAAAAAAAHMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T15:28:56.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Homes.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Homes.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Homes.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Homes.cs",
+              "RelativeToolTip": "DesingProject\\Homes.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAIwKsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T10:13:23.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "user.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\user.cs",
+              "RelativeDocumentMoniker": "DesingProject\\user.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\user.cs [Design]",
+              "RelativeToolTip": "DesingProject\\user.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T17:52:23.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Examination.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Examination.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Examination.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Examination.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Examination.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T19:48:30.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Fees.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Fees.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Fees.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Fees.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Fees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T17:41:42.363Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Class.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Class.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Class.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Class.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Class.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T11:55:01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Courses.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Courses.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Courses.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Courses.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Courses.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T04:11:02.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Proferssore.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Proferssore.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Proferssore.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Proferssore.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Proferssore.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T16:23:58.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Departments.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Departments.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Departments.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Departments.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Departments.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T15:28:54.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Students.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Students.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Students.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Students.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Students.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T05:36:06.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Homes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Homes.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Homes.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Homes.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Homes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T17:22:11.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Program.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Program.cs",
+              "RelativeToolTip": "DesingProject\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABIAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T06:33:05.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Login.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Login.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Login.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T06:30:12.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Attendance.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Attendance.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Attendance.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Attendance.cs [Design]",
+              "RelativeToolTip": "DesingProject\\Attendance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T13:46:22.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Attendance.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Attendance.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Attendance.cs",
+              "RelativeToolTip": "DesingProject\\Attendance.cs",
+              "ViewState": "AQIAADkBAAAAAAAAAAApwEIBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T14:58:12.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Login.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Login.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Login.cs",
+              "RelativeToolTip": "DesingProject\\Login.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAiwGcAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T06:30:16.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Attendance.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Attendance.Designer.cs",
+              "RelativeDocumentMoniker": "DesingProject\\Attendance.Designer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\DesingProject\\DesingProject\\Attendance.Designer.cs",
+              "RelativeToolTip": "DesingProject\\Attendance.Designer.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAABYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T16:26:52.026Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

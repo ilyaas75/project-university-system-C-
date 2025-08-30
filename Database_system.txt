@@ -1,0 +1,120 @@
+CREATE TABLE [dbo].[DepartmentTbl]
+(
+ [DepNum] INT NOT NULL PRIMARY KEY IDENTITY(500, 1), 
+    [DepName] VARCHAR(50) NOT NULL, 
+    [DepHOP] INT NOT NULL, 
+    [DepHOPName] VARCHAR(50) NOT NULL, 
+    [DepIntake] INT NOT NULL, 
+    [DepFees] INT NOT NULL
+)
+
+CREATE TABLE [dbo].[StudentTbl]
+(
+[StNum] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [StName] VARCHAR(50) NOT NULL, 
+    [StDOB] DATE NOT NULL, 
+    [StGen] VARCHAR(50) NOT NULL, 
+    [StAddress] VARCHAR(100) NOT NULL, 
+    [StDepID] INT NOT NULL, 
+    [StDepName] VARCHAR(100) NOT NULL, 
+    [StPhone] VARCHAR(15) NOT NULL, 
+    [Stsem] INT NOT NULL,
+ CONSTRAINT [Fk1] FOREIGN KEY ([StDepID]) REFERENCES [DepartmentTbl]([DepNum])
+)
+
+CREATE TABLE [dbo].[ProfessorTbl]
+(
+ [PrNum] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [PrName] VARCHAR(50) NOT NULL, 
+    [PrDOB] DATE NOT NULL, 
+    [PrGen] VARCHAR(10) NOT NULL, 
+    [PrAdd] VARCHAR(100) NOT NULL, 
+    [PrQual] VARCHAR(50) NOT NULL, 
+    [PrExp] INT NOT NULL, 
+    [PrDepId] INT NOT NULL, 
+    [PrDepName] VARCHAR(50) NOT NULL, 
+    [PrSalary] INT NOT NULL,
+ CONSTRAINT [Fk2] FOREIGN KEY ([PrDepId]) REFERENCES [DepartmentTbl]([DepNum])
+)
+
+CREATE TABLE [dbo].[CourseTbl]
+(
+  [CNum] INT NOT NULL PRIMARY KEY, 
+    [CName] VARCHAR(50) NOT NULL, 
+    [CDuration] INT NOT NULL, 
+    [CDepId] INT NOT NULL, 
+    [CDepName] VARCHAR(50) NOT NULL, 
+    [Cprofid] INT NOT NULL, 
+    [CPrName ] VARCHAR(50) NOT NULL,
+CONSTRAINT [Fk3] FOREIGN KEY ([CDepId]) REFERENCES [DepartmentTbl]([DepNum]), 
+ CONSTRAINT [Fk4] FOREIGN KEY ([Cprofid]) REFERENCES [ProfessorTbl]([PrNum])
+)
+
+CREATE TABLE [dbo].[CollegeTbl]
+(
+  [CoNum] INT NOT NULL PRIMARY KEY, 
+    [CoName] VARCHAR(50) NOT NULL, 
+    [CoCity ] VARCHAR(50) NOT NULL, 
+    [CoDate] DATE NOT NULL, 
+    [CPrinciple] VARCHAR(50) NOT NULL
+)
+
+CREATE TABLE [dbo].[FeesTbl]
+(
+  [FNum] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [StNum ] INT NOT NULL, 
+    [StName] VARCHAR(50) NOT NULL, 
+    [StDep] VARCHAR(50) NOT NULL, 
+    [FPeriod ] VARCHAR(50) NOT NULL, 
+    [FAmount] INT NOT NULL, 
+    [PayDate ] DATE NOT NULL,
+   CONSTRAINT [Fk6] FOREIGN KEY ([StNum]) REFERENCES [StudentTbl]([StNum])
+)
+
+CREATE TABLE [dbo].[SalaryTbl]
+(
+  [Id] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [StNum] INT FOREIGN KEY REFERENCES [StudentTbl]([StNum]), 
+    [PrNum] INT NOT NULL, 
+    [PrName] VARCHAR(50) NOT NULL, 
+    [PrSalary] INT NOT NULL, 
+    [SPeriod] VARCHAR(50) NOT NULL, 
+    [SPDate] DATE NOT NULL,
+ CONSTRAINT [Fk7] FOREIGN KEY ([PrNum]) REFERENCES [dbo].[ProfessorTbl] ([PrNum])
+)
+
+CREATE TABLE [dbo].[ClassTbl]
+(
+  [ClNum] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [DepNum] INT NOT NULL, 
+    [ProfNum] INT NOT NULL, 
+    [RoomNum] VARCHAR(20) NOT NULL,
+CONSTRAINT [Fk9] FOREIGN KEY ([DepNum]) REFERENCES [DepartmentTbl]([DepNum]),
+CONSTRAINT [Fk10] FOREIGN KEY ([ProfNum]) REFERENCES [ProfessorTbl]([PrNum])
+
+)
+
+CREATE TABLE [dbo].[ExamitionTbl]
+(
+   [ExamID] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [CourName] VARCHAR(50) NOT NULL, 
+    [Date] DATE NOT NULL, 
+    [RoomNUm] VARCHAR(20) NOT NULL
+)
+
+CREATE TABLE [dbo].[AttendanceTbl]
+(
+   [AttNum] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [StNum] INT NOT NULL, 
+    [CNum] INT NOT NULL, 
+    [Date] DATE NOT NULL, 
+    [Status] VARCHAR(50) NOT NULL,
+    CONSTRAINT [Fk11] FOREIGN KEY ([StNum]) REFERENCES [StudentTbl]([StNum]),
+    CONSTRAINT [Fk12] FOREIGN KEY ([CNum]) REFERENCES [CourseTbl]([CNum])
+   
+)
+CREATE TABLE users (
+    user_Id INT PRIMARY KEY,
+    name VARCHAR(50),
+    password VARCHAR(50)
+);
